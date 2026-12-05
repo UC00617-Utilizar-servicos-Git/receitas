@@ -7,6 +7,8 @@
 
 #### Passo 2
 
+### Passo 3
+
 #### Passo 4
 
 * Colocar o chocolate

@@ -14,8 +14,13 @@
 #### Passo 7
 
 * Colocar o chocolate
-* Colocar o chocolate
-* Colocar o chocolate
-* Colocar o chocolate
 
 #### Passo 8
+
+#### Passo 10
+
+#### Passo 20
+
+* Colocar natas
+
+#### Passo 30

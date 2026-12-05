@@ -11,17 +11,16 @@
 
 * Colocar o forno
 
-#### Passo 4
+#### Passo 7
 
 * Colocar o chocolate
+
+#### Passo 8
+
+#### Passo 10
 
 #### Passo 20
 
-* Colocar o chocolate
-* Colocar o chocolate
 * Colocar natas
-* Colocar o chocolate
-
-#### Passo 10
 
 #### Passo 30

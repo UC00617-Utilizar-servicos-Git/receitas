@@ -22,5 +22,7 @@
 #### Passo 20
 
 * Colocar natas
+* Colocar natas
+* Colocar natas
 
-#### Passo 30
+#### Passo 20

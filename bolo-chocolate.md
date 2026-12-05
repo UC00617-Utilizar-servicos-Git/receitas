@@ -11,6 +11,11 @@
 
 * Colocar o forno
 
-#### Passo 4
+#### Passo 7
 
 * Colocar o chocolate
+* Colocar o chocolate
+* Colocar o chocolate
+* Colocar o chocolate
+
+#### Passo 8

@@ -1,0 +1,33 @@
+# =====================================================================
+# CODEOWNERS — exemplo para a UC00617 (Utilizar serviços Git e GitHub)
+# Colocar em: .github/CODEOWNERS  (ou na raiz, ou em docs/)
+#
+# Regras:
+#  - Cada linha: <padrão de ficheiros>  <dono1> <dono2> ...
+#  - Donos: @utilizador, @organizacao/equipa ou email
+#  - A ÚLTIMA regra que corresponde ao ficheiro é a que vale
+#  - Os padrões seguem a sintaxe do .gitignore (exceto "!" e "[ ]")
+# =====================================================================
+
+# 1) Dono por omissão: tudo o que não tiver regra mais específica abaixo
+*                       @tiagomartins91
+
+# 2) Por extensão: qualquer ficheiro .java em qualquer pasta
+*.java                  @empresa-exemplo/equipa-backend
+
+# 3) Por pasta (e tudo o que está dentro, recursivamente)
+/src/frontend/          @empresa-exemplo/equipa-frontend
+/docs/                  @empresa-exemplo/equipa-docs @ana-silva
+
+# 4) Pipelines de CI/CD: só a equipa de DevOps aprova alterações
+/.github/workflows/     @empresa-exemplo/equipa-devops
+
+# 5) Ficheiros sensíveis: dois donos obrigatórios
+/pom.xml                @empresa-exemplo/equipa-backend @empresa-exemplo/equipa-devops
+/.github/CODEOWNERS     @tiagomartins91
+
+# 6) Pasta "apps" em qualquer nível do repositório
+apps/                   @joao-santos
+
+# 7) Exceção: ficheiros sem dono (ninguém é pedido para rever)
+/src/frontend/gerados/

@@ -1,0 +1,35 @@
+# .github/workflows/validar-pr.yml
+name: Validar pull request
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter os ficheiros do repositório
+        uses: actions/checkout@v6
+
+      - name: Título do PR segue Conventional Commits
+        env:
+          TITULO: ${{ github.event.pull_request.title }}
+          PADRAO: '^(feat|fix|docs|chore|ci)(\(.+\))?: .+'
+        run: |
+          echo "Título: $TITULO"
+          if ! [[ "$TITULO" =~ $PADRAO ]]; then
+            echo "::error::Título inválido. Ex.: feat: adiciona receita"
+            exit 1
+          fi
+
+      - name: Nomes dos ficheiros .md sem espaços
+        run: |
+          if git ls-files '*.md' | grep ' '; then
+            echo "::error::Nomes com espaços. Usa hífens: arroz-doce.md"
+            exit 1
+          fi
